@@ -72,9 +72,12 @@
             // 
             numericUpDownInterval.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             numericUpDownInterval.Location = new System.Drawing.Point(12, 27);
+            numericUpDownInterval.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            numericUpDownInterval.Minimum = new decimal(new int[] { 2, 0, 0, 0 });
             numericUpDownInterval.Name = "numericUpDownInterval";
             numericUpDownInterval.Size = new System.Drawing.Size(175, 23);
             numericUpDownInterval.TabIndex = 3;
+            numericUpDownInterval.Value = new decimal(new int[] { 2, 0, 0, 0 });
             // 
             // radioButtonTimerEnabled
             // 
